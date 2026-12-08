@@ -3,10 +3,10 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { useGSAP } from '@gsap/react';
 
+import ReadMore from './ReadMore';
 gsap.registerPlugin(ScrollTrigger);
 import img1 from "../assets/pro1.png"
 import img2 from "../assets/pro2.png"
-import mayaImg from "../assets/project/maya.webp"
 // import img3 from "../assets/project/img1.png"
 
 export default function Website (){
@@ -44,10 +44,10 @@ export default function Website (){
     return(
         <div ref={container} className="md:w-5/6 flex-wrap flex flex-col md:flex-row justify-center gap-12 md:gap-30 md:justify-center items-center ">
             <div className="w-70 my-3 min-h-95 pb-4 flex justify-between items-center flex-col rounded-2xl  shadow-2xl shadow-black/40 ">
-                <img src={mayaImg} alt="Maya e-commerce with virtual try-on" className="object-cover object-top w-70 h-75 overflow-hidden rounded-t-2xl rounded-b-3xl" />
+                <img src="https://res.cloudinary.com/djw0srhou/image/upload/f_auto,q_auto,w_400,dpr_auto/v1796717102/Untitled_Design_3_xmacpf.png" alt="Maya e-commerce with virtual try-on" className="object-cover object-top w-70 h-75 overflow-hidden rounded-t-2xl rounded-b-3xl" />
                 <div className="flex w-full pt-4 flex-col gap-2 justify-center items-center">
-                    <h3>Maya: E-commerce with Virtual Try-On</h3>
-                    <p className="text-sm text-gray-600 text-center px-4">An e-commerce PWA with virtual try-on built on Google MediaPipe, which tracks the eyes for glasses, neck for necklaces, ears for earrings and head for hats and caps. Sellers get a dashboard with product insights and can upload photos and 3D models. Includes Stripe payments and Google and GitHub sign-in.</p>
+                    <h3>Maya E-commerce</h3>
+                    <ReadMore>An e-commerce PWA with virtual try-on built on Google MediaPipe, which tracks the eyes for glasses, neck for necklaces, ears for earrings and head for hats and caps. Sellers get a dashboard with product insights and can upload photos and 3D models. Includes Stripe payments and Google and GitHub sign-in.</ReadMore>
                     <button className="rounded-4xl text-white bg-amber-300 pt-2 pb-2 pl-8 pr-8 w-40 "><a href="https://maya-three-mu.vercel.app/" target="_blank" rel="noopener noreferrer">View more</a></button>
                 </div>
             </div>
@@ -55,7 +55,7 @@ export default function Website (){
                 <img src="https://res.cloudinary.com/djw0srhou/image/upload/f_auto,q_auto,w_400,dpr_auto/v1791556286/Dark_Blue_and_White_Futuristic_Geometric_Modern_Technology_Flyer_2_vxmipp.png" alt="Project 3" className="bject-cover w-70 h-75 overflow-hidden rounded-t-2xl rounded-b-3xl" />
                 <div className="flex w-full pt-4 justify-center items-center flex-col gap-2">
                     <h3>E-commerce Platform</h3>
-                    <p className="text-sm text-gray-600 text-center px-4">An online store with product listings, a shopping cart and a smooth checkout flow.</p>
+                    <ReadMore>An online store with product listings, a shopping cart and a smooth checkout flow.</ReadMore>
                     <button className="rounded-4xl text-white bg-amber-300 pt-2 pb-2 pl-8 pr-8 w-40 "><a href="https://frontend-ecommerce-gy35.vercel.app/" target="_blank" rel="noopener noreferrer">View more</a></button>
                 </div>
             </div>
@@ -63,7 +63,7 @@ export default function Website (){
                 <img src="https://res.cloudinary.com/djw0srhou/image/upload/f_auto,q_auto,w_400,dpr_auto/v1782811006/img2_dhke9m.png" alt="Project 1" className="object-cover w-70 h-75 overflow-hidden rounded-t-2xl rounded-b-3xl" />
                 <div className="flex w-full pt-4 flex-col gap-2 justify-center items-center">
                     <h3>Hotel Booking Website</h3>
-                    <p className="text-sm text-gray-600 text-center px-4">A hotel website where users can browse rooms, check availability and make bookings.</p>
+                    <ReadMore>A hotel website where users can browse rooms, check availability and make bookings.</ReadMore>
                     <button className="rounded-4xl text-white bg-amber-300 pt-2 pb-2 pl-8 pr-8 w-40View more"><a href="https://effulgent-semolina-13e511.netlify.app/" target="_blank" rel="noopener noreferrer">View more</a></button>
                 </div>
             </div>
@@ -71,7 +71,7 @@ export default function Website (){
                 <img src="https://res.cloudinary.com/djw0srhou/image/upload/f_auto,q_auto,w_400,dpr_auto/v1782811001/img1_arjrz9.png" alt="Project 2" className="bject-cover w-70 h-75 overflow-hidden rounded-t-2xl rounded-b-3xl" />
                 <div className="flex w-full pt-4 flex-col gap-2 justify-center items-center">
                     <h3>Photography  Website </h3>
-                    <p className="text-sm text-gray-600 text-center px-4">A portfolio website for a photography studio that showcases galleries and services.</p>
+                    <ReadMore>A portfolio website for a photography studio that showcases galleries and services.</ReadMore>
                     <button className="rounded-4xl text-white bg-amber-300 pt-2 pb-2 pl-8 pr-8 w-40 "><a href="https://bashaashaastudio.netlify.app/" target="_blank" rel="noopener noreferrer">View more</a></button>
                 </div>
             </div>
@@ -79,7 +79,7 @@ export default function Website (){
                 <img src="https://res.cloudinary.com/djw0srhou/image/upload/f_auto,q_auto,w_400,dpr_auto/v1782810990/Home_3_bvvfbr.png" alt="Project 3" className="bject-cover w-70 h-75 overflow-hidden rounded-t-2xl rounded-b-3xl" />
                 <div className="flex w-full pt-4 flex-col gap-2 justify-center items-center">
                     <h3>Blog Platform</h3>
-                    <p className="text-sm text-gray-600 text-center px-4">A blog platform for writing, publishing and reading articles.</p>
+                    <ReadMore>A blog platform for writing, publishing and reading articles.</ReadMore>
                     <button className="rounded-4xl text-white bg-amber-300 pt-2 pb-2 pl-8 pr-8 w-40 "><a href="https://youtu.be/I9LpE_u1l2Y">View more</a></button>
                 </div>
             </div>
@@ -88,7 +88,7 @@ export default function Website (){
                 <img src="https://res.cloudinary.com/djw0srhou/image/upload/f_auto,q_auto,w_400,dpr_auto/v1791556281/AR_Floating_Elements_Flyer_b658oh.png" alt="Project 3" className="bject-cover w-70 h-75 overflow-hidden rounded-t-2xl rounded-b-3xl" />
                 <div className="flex w-full pt-4 flex-col gap-2 justify-center items-center">
                     <h3>To-Do App</h3>
-                    <p className="text-sm text-gray-600 text-center px-4">A simple task manager for adding, completing and organizing daily to-dos.</p>
+                    <ReadMore>A simple task manager for adding, completing and organizing daily to-dos.</ReadMore>
                     <button className="rounded-4xl text-white bg-amber-300 pt-2 pb-2 pl-8 pr-8 w-40 "><a href="https://yaayoo.vercel.app/" target="_blank" rel="noopener noreferrer"g>View more</a></button>
                 </div>
             </div>
