@@ -46,8 +46,8 @@ export default function Website (){
             <div className="w-70 my-3 min-h-95 pb-4 flex justify-between items-center flex-col rounded-2xl  shadow-2xl shadow-black/40 ">
                 <img src="https://res.cloudinary.com/djw0srhou/image/upload/f_auto,q_auto,w_400,dpr_auto/v1796717102/Untitled_Design_3_xmacpf.png" alt="Maya e-commerce with virtual try-on" className="object-cover object-top w-70 h-75 overflow-hidden rounded-t-2xl rounded-b-3xl" />
                 <div className="flex w-full pt-4 flex-col gap-2 justify-center items-center">
-                    <h3>Maya: AI Virtual Try-On</h3>
-                    <ReadMore>An AI-powered e-commerce PWA. Its virtual try-on uses Google MediaPipe computer vision models to detect the face and body in real time, placing glasses on the eyes, necklaces on the neck, earrings on the ears and hats and caps on the head. Sellers get a dashboard with full product insights and can upload photos and 3D models. Includes Stripe payments and Google and GitHub sign-in.</ReadMore>
+                    <h3>Maya: AR Virtual Try-On</h3>
+                    <ReadMore>An e-commerce PWA where shoppers try products on live through their camera. AI-powered tracking (Google MediaPipe) detects the face and body in real time, and 3D models are anchored to the eyes, neck, ears, and head for glasses, necklaces, earrings, and hats. Sellers get a dashboard with product insights and can upload photos and 3D models. Includes Stripe payments and Google and GitHub sign-in.</ReadMore>
                     <button className="rounded-4xl text-white bg-amber-300 pt-2 pb-2 pl-8 pr-8 w-40 "><a href="https://maya-three-mu.vercel.app/" target="_blank" rel="noopener noreferrer">View more</a></button>
                 </div>
             </div>
