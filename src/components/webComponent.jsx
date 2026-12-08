@@ -6,6 +6,7 @@ import { useGSAP } from '@gsap/react';
 gsap.registerPlugin(ScrollTrigger);
 import img1 from "../assets/pro1.png"
 import img2 from "../assets/pro2.png"
+import mayaImg from "../assets/project/maya.webp"
 // import img3 from "../assets/project/img1.png"
 
 export default function Website (){
@@ -42,6 +43,14 @@ export default function Website (){
     }, { scope: container });
     return(
         <div ref={container} className="md:w-5/6 flex-wrap flex flex-col md:flex-row justify-center gap-12 md:gap-30 md:justify-center items-center ">
+            <div className="w-70 my-3 min-h-95 pb-4 flex justify-between items-center flex-col rounded-2xl  shadow-2xl shadow-black/40 ">
+                <img src={mayaImg} alt="Maya e-commerce with virtual try-on" className="object-cover object-top w-70 h-75 overflow-hidden rounded-t-2xl rounded-b-3xl" />
+                <div className="flex w-full pt-4 flex-col gap-2 justify-center items-center">
+                    <h3>Maya: E-commerce with Virtual Try-On</h3>
+                    <p className="text-sm text-gray-600 text-center px-4">An e-commerce PWA with virtual try-on built on Google MediaPipe, which tracks the eyes for glasses, neck for necklaces, ears for earrings and head for hats and caps. Sellers get a dashboard with product insights and can upload photos and 3D models. Includes Stripe payments and Google and GitHub sign-in.</p>
+                    <button className="rounded-4xl text-white bg-amber-300 pt-2 pb-2 pl-8 pr-8 w-40 "><a href="https://maya-three-mu.vercel.app/" target="_blank" rel="noopener noreferrer">View more</a></button>
+                </div>
+            </div>
             <div ref={box3} className="w-70 my-3 min-h-95 pb-4 flex justify-between items-center flex-col rounded-2xl  shadow-2xl shadow-black/40 ">
                 <img src="https://res.cloudinary.com/djw0srhou/image/upload/f_auto,q_auto,w_400,dpr_auto/v1791556286/Dark_Blue_and_White_Futuristic_Geometric_Modern_Technology_Flyer_2_vxmipp.png" alt="Project 3" className="bject-cover w-70 h-75 overflow-hidden rounded-t-2xl rounded-b-3xl" />
                 <div className="flex w-full pt-4 justify-center items-center flex-col gap-2">
