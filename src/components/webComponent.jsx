@@ -47,7 +47,7 @@ export default function Website (){
                 <img src="https://res.cloudinary.com/djw0srhou/image/upload/f_auto,q_auto,w_400,dpr_auto/v1796717102/Untitled_Design_3_xmacpf.png" alt="Maya e-commerce with virtual try-on" className="object-cover object-top w-70 h-75 overflow-hidden rounded-t-2xl rounded-b-3xl" />
                 <div className="flex w-full pt-4 flex-col gap-2 justify-center items-center">
                     <h3>Maya: AR Virtual Try-On</h3>
-                    <ReadMore>An e-commerce PWA where shoppers try products on live through their camera. AI-powered tracking (Google MediaPipe) detects the face and body in real time, and 3D models are anchored to the eyes, neck, ears, and head for glasses, necklaces, earrings, and hats. Sellers get a dashboard with product insights and can upload photos and 3D models. Includes Stripe payments and Google and GitHub sign-in.</ReadMore>
+                    <ReadMore>AI-powered tracking (Google MediaPipe) detects the face and body in real time, so shoppers can try products on live through their camera. 3D models are anchored to the eyes, neck, ears, and head for glasses, necklaces, earrings, and hats. This e-commerce PWA also gives sellers a dashboard with product insights where they can upload photos and 3D models. Includes Stripe payments and Google and GitHub sign-in.</ReadMore>
                     <button className="rounded-4xl text-white bg-amber-300 pt-2 pb-2 pl-8 pr-8 w-40 "><a href="https://maya-three-mu.vercel.app/" target="_blank" rel="noopener noreferrer">View more</a></button>
                 </div>
             </div>

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 
-// Shows text clamped to 2 lines, with a toggle when the text is longer than that.
+// Shows text clamped to 3 lines, with a toggle when the text is longer than that.
 export default function ReadMore({ children }) {
     const textRef = useRef(null);
     const [expanded, setExpanded] = useState(false);
@@ -19,7 +19,7 @@ export default function ReadMore({ children }) {
 
     return (
         <div className="px-4 text-center">
-            <p ref={textRef} className={`text-sm text-gray-600 min-h-10 ${expanded ? '' : 'line-clamp-2'}`}>
+            <p ref={textRef} className={`text-sm text-gray-600 min-h-15 ${expanded ? '' : 'line-clamp-3'}`}>
                 {children}
             </p>
             {/* Always rendered so every card keeps the same height; hidden when not needed. */}
