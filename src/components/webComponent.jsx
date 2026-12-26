@@ -60,6 +60,14 @@ export default function Website (){
                 </div>
             </div>
             <div ref={box1} className="w-70  my-3 min-h-95 pb-4 flex justify-between items-center flex-col rounded-2xl  shadow-2xl shadow-black/40 ">
+                <img src="https://res.cloudinary.com/djw0srhou/image/upload/f_auto,q_auto,w_400,dpr_auto/v1798272898/Untitled_Design_8_bvi9lr.png" alt="Kuku RAG document chatbot" className="object-cover w-70 h-75 overflow-hidden rounded-t-2xl rounded-b-3xl" />
+                <div className="flex w-full pt-4 flex-col gap-2 justify-center items-center">
+                    <h3>Kuku: RAG Document Chatbot</h3>
+                    <ReadMore>A multilingual AI chatbot built with retrieval-augmented generation (RAG). Upload a PDF, Word or text file and ask questions in Afaan Oromoo, Amharic, Tigrinya or English, even about a document written in another language. Kuku splits each file into chunks, turns them into vectors with the bge-m3 embedding model and stores them in PostgreSQL with pgvector. For each question it finds the 5 closest chunks, and Gemini streams back an answer that uses only those passages, with numbered citations you can open and check. The chunker also splits on Ethiopic punctuation, so Amharic and Tigrinya chunks end at real sentences. Built with Next.js, React, TypeScript, Tailwind CSS and OpenRouter, and installable as a PWA.</ReadMore>
+                    <button className="rounded-4xl text-white bg-amber-300 pt-2 pb-2 pl-8 pr-8 w-40 "><a href="https://kuku-rag.vercel.app/" target="_blank" rel="noopener noreferrer">View more</a></button>
+                </div>
+            </div>
+            <div ref={box1} className="w-70  my-3 min-h-95 pb-4 flex justify-between items-center flex-col rounded-2xl  shadow-2xl shadow-black/40 ">
                 <img src="https://res.cloudinary.com/djw0srhou/image/upload/f_auto,q_auto,w_400,dpr_auto/v1782811006/img2_dhke9m.png" alt="Project 1" className="object-cover w-70 h-75 overflow-hidden rounded-t-2xl rounded-b-3xl" />
                 <div className="flex w-full pt-4 flex-col gap-2 justify-center items-center">
                     <h3>Hotel Booking Website</h3>
